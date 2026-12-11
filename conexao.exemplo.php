@@ -1,6 +1,6 @@
 <?php
 // ==========================================
-// CONEXÃO COM O BANCO DE DADOS DA GUILDA
+// CONEXÃO COM O BANCO DE DADOS DA GUILDA DE EXEMPLO
 // ==========================================
 
 $servidor = "localhost"; // Onde o cofre está (nosso próprio PC)
