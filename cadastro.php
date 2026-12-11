@@ -1,8 +1,4 @@
 <?php
-// ==========================================
-// CADASTRO.PHP - O JURAMENTO DA GUILDA
-// Cadastro de novo usuário (bônus da Aula 30)
-// ==========================================
 
 // TODO 1: Importe config.php, functions.php e conexao.php
 
