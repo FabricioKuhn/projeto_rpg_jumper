@@ -20,7 +20,7 @@ if (isset($_SESSION['usuario_id'])) {
     exit();
     }
 
-// TODO 4: Inicialize $erro = ''
+
 $erro = '';
 
 // TODO 5: Verifique se o formulário foi enviado (método POST)
